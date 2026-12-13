@@ -1,0 +1,16 @@
+# AI 模型回答盲测台 · Blind Pair Review / Blind pair review
+
+> 导入成对回答，随机隐藏两组模型的左右顺序，逐题投票并导出胜负、平局和逐题结果。
+
+Give both models the same questions. Keep A and B consistent in the input, vote on each shuffled pair and export the results. Two ties in the sample should give zero wins on either side.
+
+## Links
+
+- [Tool](https://modb-api.github.io/llm-blind-test/)
+- [README](https://github.com/Modb-API/llm-blind-test/blob/main/README.en.md)
+- [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=llm-blind-test&utm_content=llms)
+- [Claude Sonnet 和 Opus：发布说明怎么验收？](https://modb-api.github.io/ai-model-guide/guide-claude-reviews.html)
+- [claude-sonnet-4-6](https://modb-api.github.io/ai-model-guide/claude-sonnet-4-6.html)
+- [claude-opus-4-6](https://modb-api.github.io/ai-model-guide/claude-opus-4-6.html)
+- [AI API · 成本计算器](https://modb-api.github.io/ai-api-cost-calculator/)
+- [提示词批量生成器 · Prompt Matrix](https://modb-api.github.io/prompt-matrix/)
