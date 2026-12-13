@@ -4,7 +4,7 @@
 
 导入成对回答，随机隐藏两组模型的左右顺序，逐题投票并导出胜负、平局和逐题结果。
 
-[在线使用](https://modb-api.github.io/llm-blind-test/) · [AI 模型选型与接入指南](https://modb-api.github.io/ai-model-guide/) · [ModbAPI 模型与价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=llm-blind-test&utm_content=readme)
+[在线使用](https://kit.modbapi.com/llm-blind-test/) · [AI 模型选型与接入指南](https://guide.modbapi.com/) · [ModbAPI 模型与价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=llm-blind-test&utm_content=readme)
 
 ## 使用方法
 
@@ -34,4 +34,4 @@
 
 平局独立记录。复核时一起报告样本量、双方胜场和平局数，避免用单次结果推断整体能力。
 
-[Claude Sonnet 和 Opus：发布说明怎么验收？](https://modb-api.github.io/ai-model-guide/guide-claude-reviews.html) · [claude-sonnet-4-6](https://modb-api.github.io/ai-model-guide/claude-sonnet-4-6.html) · [claude-opus-4-6](https://modb-api.github.io/ai-model-guide/claude-opus-4-6.html) · [AI API · 成本计算器](https://modb-api.github.io/ai-api-cost-calculator/) · [提示词批量生成器 · Prompt Matrix](https://modb-api.github.io/prompt-matrix/)
+[Claude Sonnet 和 Opus：发布说明怎么验收？](https://guide.modbapi.com/guide-claude-reviews.html) · [claude-sonnet-4-6](https://guide.modbapi.com/claude-sonnet-4-6.html) · [claude-opus-4-6](https://guide.modbapi.com/claude-opus-4-6.html) · [AI API · 成本计算器](https://kit.modbapi.com/ai-api-cost-calculator/) · [提示词批量生成器 · Prompt Matrix](https://kit.modbapi.com/prompt-matrix/)

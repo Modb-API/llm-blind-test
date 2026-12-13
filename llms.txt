@@ -6,11 +6,11 @@ Give both models the same questions. Keep A and B consistent in the input, vote 
 
 ## Links
 
-- [Tool](https://modb-api.github.io/llm-blind-test/)
+- [Tool](https://kit.modbapi.com/llm-blind-test/)
 - [README](https://github.com/Modb-API/llm-blind-test/blob/main/README.en.md)
 - [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=llm-blind-test&utm_content=llms)
-- [Claude Sonnet 和 Opus：发布说明怎么验收？](https://modb-api.github.io/ai-model-guide/guide-claude-reviews.html)
-- [claude-sonnet-4-6](https://modb-api.github.io/ai-model-guide/claude-sonnet-4-6.html)
-- [claude-opus-4-6](https://modb-api.github.io/ai-model-guide/claude-opus-4-6.html)
-- [AI API · 成本计算器](https://modb-api.github.io/ai-api-cost-calculator/)
-- [提示词批量生成器 · Prompt Matrix](https://modb-api.github.io/prompt-matrix/)
+- [Claude Sonnet 和 Opus：发布说明怎么验收？](https://guide.modbapi.com/guide-claude-reviews.html)
+- [claude-sonnet-4-6](https://guide.modbapi.com/claude-sonnet-4-6.html)
+- [claude-opus-4-6](https://guide.modbapi.com/claude-opus-4-6.html)
+- [AI API · 成本计算器](https://kit.modbapi.com/ai-api-cost-calculator/)
+- [提示词批量生成器 · Prompt Matrix](https://kit.modbapi.com/prompt-matrix/)
