@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AI 模型回答盲测台 · Blind Pair Review | ModbAPI</title>
+    <meta
+      name="description"
+      content="导入成对回答，随机隐藏两组模型的左右顺序，逐题投票并导出胜负、平局和逐题结果。"
+    />
+    <link rel="canonical" href="https://modb-api.github.io/llm-blind-test/" />
+    <meta property="og:title" content="AI 模型回答盲测台 · Blind Pair Review" />
+    <meta
+      property="og:description"
+      content="导入成对回答，随机隐藏两组模型的左右顺序，逐题投票并导出胜负、平局和逐题结果。"
+    />
+    <meta property="og:url" content="https://modb-api.github.io/llm-blind-test/" />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "AI 模型回答盲测台",
+        "alternateName": "Blind Pair Review",
+        "description": "导入成对回答，随机隐藏两组模型的左右顺序，逐题投票并导出胜负、平局和逐题结果。",
+        "url": "https://modb-api.github.io/llm-blind-test/",
+        "inLanguage": "zh-CN",
+        "operatingSystem": "Any",
+        "applicationCategory": "DeveloperApplication",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+    <script defer src="app.js"></script>
+  </head>
+  <body data-tool="llm-blind-test">
+    <main>
+      <nav>
+        <a href="https://modb-api.github.io/ai-model-guide/"><b>M</b> ModbAPI　/　模型指南</a
+        ><a href="https://github.com/Modb-API/llm-blind-test">GitHub 源码 ↗</a>
+      </nav>
+      <header>
+        <small>BLIND PAIR REVIEW</small>
+        <h1>AI 模型回答盲测台</h1>
+        <p>导入成对回答，随机隐藏两组模型的左右顺序，逐题投票并导出胜负、平局和逐题结果。</p>
+      </header>
+      <section id="work">
+        <form id="settings">
+          <div class="bar">
+            <h2>准备题组</h2>
+            <button type="button" id="reset">恢复示例</button>
+          </div>
+          <div class="pair">
+            <label>回答 a 的来源<input id="a" value="模型甲" /></label
+            ><label>回答 b 的来源<input id="b" value="模型乙" /></label>
+          </div>
+          <label
+            >JSONL · 每行一个问题 q 和两个回答 a、b<textarea id="data" rows="6" spellcheck="false">
+{&quot;q&quot;:&quot;给雨天的书店起个名字&quot;,&quot;a&quot;:&quot;檐下书屋&quot;,&quot;b&quot;:&quot;听雨书店&quot;}
+{&quot;q&quot;:&quot;用 8 个字以内描述落日&quot;,&quot;a&quot;:&quot;长河映着余晖&quot;,&quot;b&quot;:&quot;晚霞铺满湖面&quot;}</textarea
+            >
+          </label>
+          <div class="acts">
+            <button class="primary" type="button" id="start">开始匿名评审</button>
+          </div>
+        </form>
+        <aside>
+          <div class="bar">
+            <h2 id="heading">评审结果</h2>
+            <div class="acts" id="actions">
+              <button id="copy">复制</button><button class="primary" id="save">下载</button>
+            </div>
+          </div>
+          <p id="status" role="status"></p>
+          <div id="review" hidden>
+            <p id="question"></p>
+            <div class="pair">
+              <div>
+                左侧
+                <pre id="left"></pre>
+              </div>
+              <div>
+                右侧
+                <pre id="right"></pre>
+              </div>
+            </div>
+            <div id="vote" class="acts">
+              <button data-choice="left">左侧更好</button><button data-choice="tie">平局</button
+              ><button data-choice="right">右侧更好</button>
+            </div>
+            <div class="acts"><button id="undo">重评上一题</button></div>
+          </div>
+          <button hidden id="exit">返回题组</button>
+          <pre id="result" tabindex="0"></pre>
+          <p>输入仅在当前页面处理。刷新页面前请保存结果。</p>
+        </aside>
+      </section>
+      <article>
+        <div>
+          <strong>01　准备成对回答</strong>
+          <p>
+            每行填写同一问题与两份回答，所有行保持 a、b
+            对应的模型一致。邀请另一位同事填写数据可减少记忆影响。
+          </p>
+        </div>
+        <div>
+          <strong>02　隐藏来源</strong>
+          <p>
+            开始后每题独立随机排列左右顺序。选择左侧、右侧或平局。认真判断事实和约束，不按长度投票。
+          </p>
+        </div>
+        <div>
+          <strong>03　查看结果</strong>
+          <p>
+            全部完成后下载
+            JSON，包含来源、题目、左侧对应项和获胜方。结论只代表本次所选样本，重新开始前先保存。
+          </p>
+        </div>
+      </article>
+      <footer>
+        <a href="https://modb-api.github.io/ai-model-guide/">浏览模型与实战教程 →</a
+        ><a
+          href="https://modbapi.com/zh/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=llm-blind-test&amp;utm_content=tool"
+          >在 ModbAPI 查看模型和价格 ↗</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
